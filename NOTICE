@@ -1,0 +1,11 @@
+This entry uses the public cubie notation and the six face-turn tables of the
+3x3x3 cube that Herbert Kociemba's two-phase algorithm describes, as the
+make.fun kit's reference implementation (cubejs 1.3.2) writes them:
+
+  cubejs 1.3.2
+  Copyright (c) 2013-2017 Petri Lehtinen <petri@digip.org>
+  Copyright (c) 2018 Ludovic Fernandez
+  MIT licence: https://github.com/ldez/cubejs
+
+The solver itself (coordinates, move and pruning tables, the search and its
+driver) is written for this entry.
